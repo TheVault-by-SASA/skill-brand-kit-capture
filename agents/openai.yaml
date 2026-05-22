@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Kit Capture"
+  short_description: "Capture reusable brand identity for visuals"
+  default_prompt: "Use $brand-kit-capture to build a reusable visual brand kit from this brand."
